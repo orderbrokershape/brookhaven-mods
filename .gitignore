@@ -1,0 +1,8 @@
+# fjvn-e3f028
+*.gem
+*.exe
+node_modules/
+*.log
+.DS_Store
+tmp/
+# 23pt-cbc2
